@@ -30,4 +30,6 @@ python3 src/analysis.py
 
 ## Yandex DataLens
 
-[Настройка дашборда](dashboard/README.md). Публичная ссылка и скриншот пока отсутствуют.
+[Пингвины Палмера 2007–2009](https://datalens.ru/xfsyefuceg1yf-pingviny-palmera-2007-2009) · [Поля и проверка результатов](dashboard/README.md)
+
+Дашборд сохранён. Публичный доступ пока не подтверждён.
