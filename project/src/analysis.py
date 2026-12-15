@@ -96,8 +96,7 @@ def main():
     lines = summarize(total, rows, species, years)
     answers = "\n".join(lines + [""] + numpy_summary(rows)) + "\n"
     print(answers, end="")
-    (ROOT / "results").mkdir(exist_ok=True)
-    (ROOT / "results/answers.txt").write_text(answers, encoding="utf-8")
+    (ROOT / "answers.txt").write_text(answers, encoding="utf-8")
     draw_charts(rows, species, years, ROOT / "charts")
 
 

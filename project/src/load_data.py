@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def load_data(path=ROOT / "data/source.csv"):
+def load_data(path=ROOT / "source.csv"):
     with path.open(encoding="utf-8", newline="") as file:
         rows = list(csv.DictReader(file))
 

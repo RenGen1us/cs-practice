@@ -4,7 +4,7 @@
 
 **Как различается средняя масса пингвинов трёх видов и в каком году средняя масса всей выборки была максимальной?**
 
-Использован [открытый CSV Palmer Penguins](https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv) из проекта [Horst, Hill и Gorman](https://allisonhorst.github.io/palmerpenguins/). Копия хранится в [data/source.csv](data/source.csv). Каждая строка описывает одну птицу. Из 344 строк в двух отсутствуют масса и длина ласта. Они входят в число прочитанных строк. Для всех расчётов и графиков использованы 342 полные пары измерений.
+Использован [открытый CSV Palmer Penguins](https://github.com/allisonhorst/palmerpenguins/blob/main/inst/extdata/penguins.csv) из проекта [Horst, Hill и Gorman](https://allisonhorst.github.io/palmerpenguins/). Копия хранится в [source.csv](source.csv). Каждая строка описывает одну птицу. Из 344 строк в двух отсутствуют масса и длина ласта. Они входят в число прочитанных строк. Для всех расчётов и графиков использованы 342 полные пары измерений.
 
 ## Запуск из папки project
 
@@ -17,7 +17,7 @@ python3 -m pip install numpy matplotlib
 python3 -B src/analysis.py
 ```
 
-Программа печатает и перезаписывает [ответы](results/answers.txt), затем сохраняет четыре графика. [Выводы](report.md) собраны отдельно.
+Программа печатает и перезаписывает [ответы](answers.txt), затем сохраняет четыре графика. [Выводы](report.md) собраны отдельно.
 
 ## Yandex DataLens
 
