@@ -33,3 +33,7 @@ python3 src/analysis.py
 [Пингвины Палмера 2007–2009](https://datalens.ru/xfsyefuceg1yf-pingviny-palmera-2007-2009) · [Поля и проверка результатов](dashboard/README.md)
 
 Дашборд сохранён. Публичный доступ пока не подтверждён.
+
+| Доли видов, фильтры и таблица | Средняя масса по видам и годам |
+|---|---|
+| [![Верхняя часть дашборда](dashboard/dashboard.png)](dashboard/dashboard.png) | [![Нижняя часть дашборда](dashboard/dashboard-years.png)](dashboard/dashboard-years.png) |
